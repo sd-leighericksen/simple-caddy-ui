@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  caddy-ui:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      # Point this at your Caddy Admin API
+      - CADDY_API_URL=http://caddy:2019
+      - PORT=3000
+    restart: unless-stopped
+    # Uncomment to connect to a Caddy container on the same compose network:
+    # networks:
+    #   - caddy_network
+
+  # ── Optional: run Caddy alongside the UI ──────────────────────
+  # caddy:
+  #   image: caddy:2-alpine
+  #   ports:
+  #     - "80:80"
+  #     - "443:443"
+  #     - "2019:2019"   # Admin API — only expose locally!
+  #   volumes:
+  #     - ./Caddyfile:/etc/caddy/Caddyfile
+  #     - caddy_data:/data
+  #     - caddy_config:/config
+  #   restart: unless-stopped
+  #   networks:
+  #     - caddy_network
+
+# networks:
+#   caddy_network:
+#     external: true
+
+# volumes:
+#   caddy_data:
+#   caddy_config:
