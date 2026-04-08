@@ -2,7 +2,7 @@
 
 A modern dark web UI for editing [Caddy](https://caddyserver.com/) server configuration. No JSON knowledge required — use the visual editor to manage servers and routes, or drop into the raw JSON editor when you need full control.
 
-**By [Leigh Ericksen](https://github.com/leigh-ericksen)**
+**By [Leigh Ericksen](https://github.com/sd-leighericksen)**
 
 ---
 

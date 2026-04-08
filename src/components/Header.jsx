@@ -1,6 +1,6 @@
 import { Github, RefreshCw, Play, Zap } from 'lucide-react'
 
-const GITHUB_REPO = 'https://github.com/leigh-ericksen/simple-caddy-ui'
+const GITHUB_REPO = 'https://github.com/sd-leighericksen/simple-caddy-ui'
 
 const tabs = [
   { id: 'visual', label: 'Visual Editor', icon: '🧩' },
@@ -13,11 +13,11 @@ export default function Header({ caddyUrl, onCaddyUrlChange, onLoad, onApply, ac
       {/* Top bar */}
       <div className="flex items-center gap-3 px-5 h-14">
         {/* Logo */}
-        <div className="flex items-center gap-2 mr-2">
-          <div className="w-7 h-7 bg-accent/20 border border-accent/30 rounded-lg flex items-center justify-center">
+        <div className="flex items-center gap-2 mr-2 flex-shrink-0">
+          <div className="w-7 h-7 bg-accent/20 border border-accent/30 rounded-lg flex items-center justify-center flex-shrink-0">
             <Zap size={14} className="text-accent-hover" />
           </div>
-          <span className="font-bold text-[15px] tracking-tight text-slate-100">
+          <span className="font-bold text-[15px] tracking-tight text-slate-100 whitespace-nowrap">
             Simple Caddy UI
           </span>
         </div>
